@@ -1,0 +1,88 @@
+warning: `VIRTUAL_ENV=/opt/homebrew/opt/python@3.12/Frameworks/Python.framework/Versions/3.12` does not match the project environment path `.venv` and will be ignored
+========================================================================
+V0 RAW JSON OUTPUT (no validation, no grounding constraint)
+========================================================================
+```json
+{
+  "call_id": "messy_negotiation",
+  "deal_stage": "Negotiation",
+  "deal_stage_evidence": "\"I wanted to circle back on the proposal we sent over two weeks ago and see where your head's at.\" — proposal already in hand; discussion centered on timing, budget, and competitive alternatives.",
+  "blockers": [
+    "Warehouse migration pulled forward is consuming bandwidth and may delay decision",
+    "Workday being evaluated by an influential (unnamed) internal stakeholder",
+    "Budget authority not identified; James unwilling to commit to the proposed number without finance sign-off",
+    "No clear decision timeline; James wants to 'get his arms around' migration and Workday conversation first"
+  ],
+  "competitors_mentioned": [
+    "Workday"
+  ],
+  "action_items": [
+    {
+      "owner": "James Whitford",
+      "task": "Send over available times for a follow-up call next week (Wednesday or Thursday preferred)",
+      "due_date": "next week"
+    },
+    {
+      "owner": "James Whitford",
+      "task": "Identify and introduce the appropriate finance contact for budget/commercial discussions",
+      "due_date": null
+    },
+    {
+      "owner": "rep",
+      "task": "Prepare competitive comparison sheet (Sora vs. Workday) to have ready if James requests it",
+      "due_date": "next week"
+    },
+    {
+      "owner": "rep",
+      "task": "Follow up if no calendar invite received by end of next week",
+      "due_date": "2026-05-01"
+    }
+  ],
+  "meddic": {
+    "metrics": {
+      "value": "Approximately 10–20% of routes require manual re-planning due to dispatch errors",
+      "confidence": "medium",
+      "evidence": "\"Yeah, I mean, it's in that range. We haven't measured it lately. Could be ten, could be twenty.\""
+    },
+    "economic_buyer": {
+      "value": null,
+      "confidence": "low",
+      "evidence": null
+    },
+    "decision_criteria": {
+      "value": null,
+      "confidence": "low",
+      "evidence": null
+    },
+    "decision_process": {
+      "value": "James needs to resolve warehouse migration timeline and internal Workday conversation before progressing; finance must approve the commercial terms",
+      "confidence": "medium",
+      "evidence": "\"Let me get my arms around the warehouse migration timeline and the Workday conversation, and then we'll know more.\" and \"That's a question for finance honestly. I don't want to commit to a number without — you know how it is.\""
+    },
+    "identify_pain": {
+      "value": "Manual dispatch errors causing 10–20% of routes to require re-planning",
+      "confidence": "medium",
+      "evidence": "\"Last time we talked you mentioned the manual dispatch errors were costing you — I think you said something like fifteen percent of routes needed re-planning. Is that still the case?\" / \"Yeah, I mean, it's in that range.\""
+    },
+    "champion": {
+      "value": null,
+      "confidence": "low",
+      "evidence": null
+    }
+  },
+  "notes": "James acknowledged the product is good but cited timing pressures (warehouse migration) and an unnamed internal stakeholder pushing Workday as friction points. He is not the economic buyer and declined to name the finance contact without first giving them a heads-up. The Workday mention appears to come from a non-identified but influential team member. Deal is stalling; momentum risk is moderate-to-high."
+}
+```
+
+========================================================================
+V0 EMAIL OUTPUT — compare to JSON above; look for ungrounded claims
+========================================================================
+Subject: Next steps from today's call — NorthStar / Sora
+
+James, thanks for the time today. I want to make sure we keep things moving while you sort out the migration timeline — please do send over a couple of windows for next Wednesday or Thursday so we can lock something in.
+
+On the Workday question, I'm happy to put together a focused side-by-side if it becomes useful — just say the word. And whenever you're ready to loop in your finance contact, I'll follow their lead on how they want to handle the commercial conversation.
+
+Looking forward to the follow-up next week.
+
+Sarah
