@@ -1,0 +1,47 @@
+Call: PaymentsCo discovery
+Date: 2026-04-22
+Participants:
+  - Sarah Chen (AE, Sora)
+  - Mark Rivera (VP Engineering, PaymentsCo)
+
+---
+
+Sarah: Hey Mark, thanks for making the time. I know you've got a lot going on with the Series B announcement last week — congrats on that, by the way.
+
+Mark: Thanks, yeah, it's been a sprint. Appreciate you being flexible on the reschedule.
+
+Sarah: Of course. So I want to keep this useful for you — I read your engineering blog post on reconciliation last month, and it sounded like that's eating a lot of your team's time. Can you walk me through what the day-to-day looks like right now?
+
+Mark: Yeah, so honestly it's painful. We've got two engineers — Priya and Dan — who basically spend twelve hours a week each running reconciliation jobs against our payment processor exports. It's a Python script Priya wrote eighteen months ago and it's held together with tape at this point. Every time the processor changes their CSV format, which they do quarterly, we lose a sprint.
+
+Sarah: Twelve hours a week, each — so call it 24 engineering hours a week on a maintenance task.
+
+Mark: Right. And that's just keeping the lights on. We're not adding new payment rails because of it.
+
+Sarah: Got it. And on the business side — has anyone put a number on what that's costing you?
+
+Mark: David — that's our CFO, David Park — he's been pushing me on this for two quarters now. He's the one who told me to start looking at vendors. We've done some napkin math, fully loaded those engineers are around two-fifty each, so just on opportunity cost we're burning maybe a hundred and twenty grand a year on this, plus we've delayed the BNPL integration twice because of it.
+
+Sarah: That's helpful context. So if I'm hearing you right, David is the one who's going to sign off on a vendor purchase here?
+
+Mark: Yeah, anything over fifty K needs his sign-off. We've got budget approved up to eighty K for this fiscal year — that's the window.
+
+Sarah: Perfect. And what does the eval process look like on your end? Like, walk me through how you'd actually decide.
+
+Mark: So I'd want a working demo — not slides, an actual demo against our data shape. Then a two-week proof of concept where we run it in parallel with the existing script. The technical bar is SOC2 Type 2, has to be Postgres-compatible because our warehouse is Postgres, and sub-hundred-millisecond p99 on the reconciliation API. If we get past those, David and I make the call together. He'd want to see it work in May.
+
+Sarah: That's clear. So technically — SOC2, Postgres, sub-100ms p99. Decision is you and David in May after a two-week parallel run.
+
+Mark: Yeah.
+
+Sarah: Are you looking at anyone else?
+
+Mark: We had a call with Stripe two weeks ago about their reconciliation product. Honestly it's too tied to their processor — we use Adyen for European volume, so a Stripe-locked solution is a non-starter. You're the only other one we're seriously evaluating.
+
+Sarah: Got it. Let me propose next steps. I'll send over our SOC2 Type 2 report this afternoon. Can we get a demo on the calendar for next Tuesday — I'd want Priya and Dan in the room since they're the ones who'll feel the pain or the relief. And it would help if you could share a sample reconciliation file, redacted is fine, so we demo against your data shape, not toy data.
+
+Mark: Tuesday works. I'll loop them in. I can get you a redacted sample by end of week — Priya owns that.
+
+Sarah: Perfect. I'll send the calendar invite and the SOC2 docs today.
+
+Mark: Sounds good. Thanks Sarah.

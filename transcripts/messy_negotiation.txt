@@ -1,0 +1,55 @@
+Call: NorthStar Logistics check-in
+Date: 2026-04-24
+Participants:
+  - Sarah Chen (AE, Sora)
+  - James Whitford (Director of Operations, NorthStar Logistics)
+
+---
+
+Sarah: Hey James, good to see you. How was the trip?
+
+James: Oh, you know, it was fine, it was Phoenix. Hot. Anyway, where are we — what did we want to cover today?
+
+Sarah: I wanted to circle back on the proposal we sent over two weeks ago and see where your head's at. Last time we spoke you were going to walk it through with the team.
+
+James: Right, right. So I did share it. The team has, I'd say, mixed feelings? It's not — look, the product is good, I think we're aligned on that part. It's more of a, uh, a timing question.
+
+Sarah: Can you say more about timing? Is there something specific driving that?
+
+James: Well, we've got a lot on. There's the warehouse migration, that's been pulled forward. And then I think there's some appetite to look at — some folks have been talking about Workday, I don't know if you've come across them, but —
+
+Sarah: Workday for operations management?
+
+James: Yeah, well, I mean, they do a lot of things. Someone on the team had used them at a previous company. I'm not sure if it's apples to apples with what you do but it's, you know, it's in the conversation.
+
+Sarah: Got it. When you say "someone on the team" — is that a decision-maker, or —
+
+James: It's, uh, I'd rather not get into specifics. But it's someone whose opinion matters.
+
+Sarah: Fair enough. James, last time we talked you mentioned the manual dispatch errors were costing you — I think you said something like fifteen percent of routes needed re-planning. Is that still the case?
+
+James: Yeah, I mean, it's in that range. We haven't measured it lately. Could be ten, could be twenty.
+
+Sarah: Okay. And on the budget side, is the number we discussed — the one in the proposal — is that still the working figure?
+
+James: That's a question for finance honestly. I don't want to commit to a number without — you know how it is.
+
+Sarah: Sure. Who on the finance side would I be working with on that?
+
+James: Let me come back to you on that. I don't want to put someone's name in your inbox without giving them a heads-up first.
+
+Sarah: Of course. So where does that leave us — what would you say is the next step?
+
+James: I think we should circle back next week sometime. Let me get my arms around the warehouse migration timeline and the Workday conversation, and then we'll know more.
+
+Sarah: Would Wednesday or Thursday work? I'd want to get something on the calendar so we don't lose momentum.
+
+James: Yeah, sometime next week. Let me check with my assistant, I'll send over a few times.
+
+Sarah: Okay. Anything I can send over in the meantime that would help — a comparison sheet against Workday, or —
+
+James: No, I don't think so. Let's just talk next week.
+
+Sarah: Sounds good James. Talk soon.
+
+James: Yep, thanks.
