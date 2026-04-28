@@ -1,0 +1,10 @@
+[project]
+name = "sora-union"
+version = "0.1.0"
+description = "Sales call transcript -> CRM payload + follow-up email"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.97.0",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+]
